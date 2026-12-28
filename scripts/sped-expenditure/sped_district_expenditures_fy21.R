@@ -7,11 +7,12 @@
 # instead, which silently broke the same filter logic in that year's script.
 # Normalizing here too means this script keeps working correctly if a future
 # refresh of the FY21 file is padded the same way.
+# updated 2026-12-28: comment fix only; South Carolina is a 7th missing state
 
 # This script analyzes the FY21 special education expenditures
 
-# There are 6 states not included in the data frame:
-# Arizona, Delaware, Illinois, Michigan, Minnesota, New York
+# There are 7 states not included in the data frame:
+# Arizona, Delaware, Illinois, Michigan, Minnesota, New York, South Carolina
 
 # load ---------------------------------
 
